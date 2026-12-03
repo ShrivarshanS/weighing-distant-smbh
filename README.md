@@ -37,14 +37,14 @@ Because spatial tracking is prevented by diffraction, cosmological surface brigh
 * Virial Theorem: Converting line broadening into velocity dispersion M_BH = f * ( R_BLR * (delta_v)^2 ) / G where f is the dimensionless geometry factor, delta_v is the emission line Doppler width
 -----
 ## 4. Research Roadmap
-() Week 1: Classical mass baselines.
-() Week 2: Empirical Radius-Luminosity (R-L) scaling relations and single-epoch TON 618 mass solver.
-() Week 3: Archival data ingestion (NGC 5548 continuum and broad H-beta time-series from AGN Watch).
-() Week 4: Comparative light-curve processing, flux normalization, and visual lag verification.
-() Week 5: Time lag (tau) extraction via Interpolated Cross-Correlation Analysis.
-() Week 6: Modeling virial factor geometry systematics across the range 1.0 <= f <= 5.5.
-() Week 7: Compiling research paper draft using the AAS LaTeX template (aastex631).
-() Week 8: Final repository release (v1.0.0) for portfolio submission.
+- [x] **Stage 1:** Classical mass baselines.
+- [x] **Stage 2:** Empirical Radius-Luminosity (R-L) scaling relations and single-epoch TON 618 mass solver.
+- [x] **Stage 3:** Archival data ingestion (NGC 5548 continuum and broad H-beta time-series from AGN Watch).
+- [ ] **Stage 4:** Comparative light-curve processing, flux normalization, and visual lag verification.
+- [ ] **Stage 5:** Time lag (tau) extraction via Interpolated Cross-Correlation Analysis.
+- [ ] **Stage 6:** Modeling virial factor geometry systematics across the range 1.0 <= f <= 5.5.
+- [ ] **Stage 7:** Compiling research paper draft using the AAS LaTeX template (`aastex631`).
+- [ ] **Stage 8:** Final repository release (`v1.0.0`) for portfolio submission.
 -----
 ## References
 
