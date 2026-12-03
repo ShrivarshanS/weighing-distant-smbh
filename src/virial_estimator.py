@@ -1,5 +1,5 @@
 """
-Week 2: Empirical R-L Scaling & Single-Epoch TON 618 Mass Estimator
+Stage 2: Empirical R-L Scaling & Single-Epoch TON 618 Mass Estimator
 Applies the Bentz et al. (2013) R-L relation and the virial mass equation.
 """
 
