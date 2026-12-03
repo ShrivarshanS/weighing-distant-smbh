@@ -1,5 +1,5 @@
 """
-Week 1: Classical Mass Solvers (Resolved Dynamical Baselines)
+Stage 1: Classical Mass Solvers (Resolved Dynamical Baselines)
 1. Solar Benchmark (Test-particle approximation)
 2. Double-Lined Eclipsing Binaries (Torres et al. 2010)
 3. Galactic Center Sgr A* via Star S2 Pericenter (Vis-viva equation)
